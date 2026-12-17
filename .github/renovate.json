@@ -19,6 +19,13 @@
       "matchFileNames": ["aem-6.5/**"],
       "matchUpdateTypes": ["major", "minor"],
       "enabled": false
+    },
+    {
+      "description": "Use Google US Maven Central mirror to avoid rate limiting",
+      "matchDatasources": ["maven"],
+      "registryUrls": [
+        "https://maven-central.storage-download.googleapis.com/maven2"
+      ]
     }
-  ] 
+  ]
 }
