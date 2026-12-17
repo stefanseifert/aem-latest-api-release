@@ -24,4 +24,4 @@ jobs:
           cache: maven
 
       - name: Build and verify
-        run: mvn -B -U clean verify
+        run: ./mvnw -s ./.maven-settings.xml --ignore-transitive-repositories -Daether.transport.http.retryHandler.serviceUnavailable=502,503,504 -B clean verify
