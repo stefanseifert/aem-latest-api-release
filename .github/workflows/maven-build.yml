@@ -14,7 +14,7 @@ jobs:
 
     steps:
       - name: Maven Build
-        uses: wcm-io-devops/github-action-maven-build@v1
+        uses: wcm-io-devops/github-action-maven-build@v2
         with:
           java-version: 25
           maven-executable: ./mvnw
