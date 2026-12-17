@@ -13,15 +13,8 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout code
-        uses: actions/checkout@v7
-
-      - name: Setup JDK
-        uses: actions/setup-java@v6
+      - name: Maven Build
+        uses: wcm-io-devops/github-action-maven-build@v1
         with:
-          distribution: temurin
           java-version: 25
-          cache: maven
-
-      - name: Build and verify
-        run: ./mvnw -s ./.maven-settings.xml --ignore-transitive-repositories -Daether.transport.http.retryHandler.serviceUnavailable=502,503,504 -B clean verify
+          maven-executable: ./mvnw
